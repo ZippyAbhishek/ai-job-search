@@ -104,7 +104,7 @@ gh repo clone ai-job-search-dev/ai-job-search
 cd ai-job-search
 git remote rename origin upstream
 gh repo create ai-job-search --private --source=. --remote=origin --push
-gh repo set-default <your-github-username>/ai-job-search
+gh repo set-default ZippyAbhishek/ai-job-search
 ```
 
 **To contribute changes back**, fork instead:

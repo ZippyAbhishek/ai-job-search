@@ -93,7 +93,7 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Abhishek Kumar Pandey - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -103,16 +103,16 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Abhishek Kumar}{Pandey}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
+\address{Bengaluru, Karnataka, India}{}{}
+\phone[mobile]{+91-9589276146}
+\email{abhishekpandey8492@gmail.com}
 % Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
 % One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
 % No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[YOUR_LINKEDIN_URL]}{\nolinkurl{[YOUR_LINKEDIN_URL]}}\\\href{[YOUR_GITHUB_URL]}{\nolinkurl{[YOUR_GITHUB_URL]}}\end{tabular}}
+\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{https://linkedin.com/in/abhishek-kumar-pandey}{\nolinkurl{https://linkedin.com/in/abhishek-kumar-pandey}}\\\href{https://github.com/ZippyAbhishek}{\nolinkurl{https://github.com/ZippyAbhishek}}\end{tabular}}
 
 \begin{document}
 \makecvtitle
@@ -174,11 +174,14 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Java Architect / Associate Architect roles:**
+> Senior Java engineer and technical lead with 13+ years of experience designing and enhancing enterprise applications. Brings hands-on expertise in Java, Spring Boot, microservices, system design, performance tuning, and observability, with a focus on dependable, scalable platforms and growing ownership of architecture and technical direction.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Senior Java Engineer / Technical Lead roles:**
+> Senior Java engineer with extensive experience delivering Spring Boot services and enterprise integrations, supporting production systems, and improving performance across application, JVM, and database layers. Experienced with Kafka, Splunk, OpenTelemetry, CI/CD, and cross-functional technical leadership.
+
+**For Performance / Platform Engineering roles:**
+> Software engineer focused on Java platform performance and reliability, with practical experience in JMeter load testing, VisualVM JVM analysis, Oracle AWR review, Splunk dashboards, and OpenTelemetry tracing. Combines application development with production troubleshooting and release coordination.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 

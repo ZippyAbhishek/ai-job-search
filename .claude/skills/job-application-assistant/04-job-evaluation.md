@@ -66,9 +66,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Java, Spring, Spring Boot, microservices, enterprise application design, system design, performance tuning, observability (Splunk and OpenTelemetry), Kafka, CI/CD coordination.
+**Moderate match areas:** Spring Batch, Hibernate, Oracle Database, JMeter, VisualVM, Oracle AWR, Ansible, Linux scripting, Spring AI, prompt engineering, RAG, and AI integration. Experience depth should be checked against each role.
+**Weak match areas:** Not assessed from the resume. Treat explicit requirements outside the listed experience as gaps to verify, not as proven weaknesses.
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -80,9 +80,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Senior Java development, enterprise applications, Spring Boot services, technical leadership, production performance and observability, financial services software.
+**Moderate:** Java architecture roles requiring broader end-to-end architecture ownership; AI integration roles based on Spring AI/RAG exposure listed in the resume, pending project details.
+**Entry-level:** No entry-level roles indicated; 13+ years of software experience per resume.
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -97,9 +97,9 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
+- Bengaluru-based roles: PASS
+- Remote or hybrid roles: Check location and attendance requirements against the candidate's Bengaluru-only search scope; remote-work preference is not yet specified.
+- Requires relocation outside Bengaluru: FAIL (current search scope is Bengaluru only; revisit if candidate changes scope)
 - Frequent international travel: FLAG (discuss with user)
 
 ### 5. Career Alignment & Motivation (0-100)
@@ -113,19 +113,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Progress into Java Architect or Associate Architect roles, as stated in the resume.
+- Take greater ownership of end-to-end system design and technical direction.
+- Use architecture decisions to improve system performance, reliability, and scalability.
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: The resume points toward system design, performance tuning, observability, scalability, and platform stability; confirm these are actual preferences.
+- Tasks that drain: Not specified.
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Not specified.
+- **Flexibility**: Not specified.
+- **Professional development**: Growth toward Java Architect / Associate Architect responsibilities (resume-stated goal).
 
 ### 6. Salary Benchmark (Optional)
 

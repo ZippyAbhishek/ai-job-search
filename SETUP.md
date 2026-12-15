@@ -323,7 +323,7 @@ Upstream keeps improving the methodology files your fork has personalized, so pl
    ```bash
    git remote rename origin upstream
    gh repo create ai-job-search --private --source=. --remote=origin --push
-   gh repo set-default <your-github-username>/ai-job-search
+   gh repo set-default ZippyAbhishek/ai-job-search
    ```
    If you already forked, your clone has an `upstream` remote and `origin` is the public fork: replace the first line with `git remote remove origin`, and pick a different repository name, because the fork already uses `ai-job-search`.
 2. **Preview what changed before pulling:**

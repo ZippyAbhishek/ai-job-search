@@ -16,28 +16,33 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 <!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 1. Improving observability across enterprise applications (Observability, operations)
+**S:** Multiple enterprise applications needed clearer production health, SLA tracking, and support for root-cause analysis.
+**T:** Improve monitoring and make operational signals easier for teams to use.
+**A:** Implemented centralized logging, monitoring, and alerting with Splunk and created production dashboards. Introduced OpenTelemetry tracing and metrics to improve end-to-end visibility across microservices.
+**R:** Established dashboards for system health, SLA tracking, and root-cause analysis, and improved visibility across services. No numerical impact is stated in the resume.
+**Use for:** "Tell me about a time you improved monitoring." "How have you made a distributed system easier to troubleshoot?"
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 2. Diagnosing performance across application and database layers (Performance engineering)
+**S:** Mission-critical Java services required performance analysis and load validation, with potential bottlenecks across the application, JVM, and database.
+**T:** Identify and address performance issues using evidence from appropriate test and diagnostic tools.
+**A:** Wrote JMeter load, stress, and endurance scripts; used VisualVM for memory, thread, and CPU analysis; reviewed Oracle AWR reports and collaborated with database teams on query and indexing work; tuned across layers.
+**R:** Conducted end-to-end performance tuning and identified issues for resolution. Specific before/after metrics are not in the resume.
+**Use for:** "Describe a difficult performance issue." "How do you approach performance testing?"
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 3. Coordinating reliable production releases (Delivery, automation)
+**S:** Enterprise application changes needed controlled deployments and reliable operational processes.
+**T:** Coordinate release activity and reduce manual deployment or operational work.
+**A:** Coordinated CI/CD deployments using Jenkins and Maven and automated deployment and operational tasks with Ansible and Linux scripting.
+**R:** Supported controlled rollouts and system stability; the resume does not quantify deployment time or incident reduction.
+**Use for:** "How have you improved a release process?" "Tell me about operational automation you introduced."
 
-<!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
+### 4. Leading technical work and developing team practices (Technical leadership, mentoring)
+**S:** Teams needed consistent technical practices while enhancing and maintaining enterprise applications.
+**T:** Contribute to technical direction and help developers follow maintainable, performance-aware standards.
+**A:** Participated in design reviews covering service boundaries, API contracts, and integrations; authored design documents and reporting standards; mentored junior developers and reviewed code.
+**R:** Contributed to shared design and monitoring practices and supported developer growth. The resume gives no numeric outcome.
+**Use for:** "How do you influence technical direction?" "How have you supported less experienced engineers?"
 
 ## Common Tough Questions
 

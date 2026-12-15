@@ -4,51 +4,41 @@ framework_version: 1.0.0
 
 # Behavioral Profile
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- You can use results from PI, DISC, Myers-Briggs, StrengthsFinder, or a self-assessment -->
-
 ## Overview
-[YOUR_NAME]'s behavioral assessment identifies them as a **[PROFILE_TYPE]** pattern. [1-2 SENTENCE_SUMMARY].
+No formal behavioral assessment or direct self-description was included in the resume. The observations below are limited to behaviors evidenced by the work history and should not be treated as a personality assessment.
 
 ## Core Behavioral Drives
 
 | Drive | Level | Meaning |
 |-------|-------|---------|
-| [DRIVE_1] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_2] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_3] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_4] | [LEVEL] | [DESCRIPTION] |
+| Technical problem solving | Evidenced in work history | Investigated performance issues across application, JVM, and database layers. |
+| Collaboration | Evidenced in work history | Worked with cross-functional teams, partners, project managers, and DB teams. |
+| Technical leadership | Evidenced in work history | Held Technical Lead responsibilities, contributed to system design, mentored developers, and reviewed code. |
+| Communication | Evidenced in work history | Authored design and analysis documents and communicated findings to stakeholders. |
 
 ## Strongest Behaviors
-- **[BEHAVIOR_1]:** [DESCRIPTION]
-- **[BEHAVIOR_2]:** [DESCRIPTION]
-- **[BEHAVIOR_3]:** [DESCRIPTION]
+- **Systematic diagnosis:** Used JMeter, VisualVM, and Oracle AWR in performance analysis and tuning.
+- **Reliability focus:** Worked on monitoring, alerting, observability, and controlled production releases.
+- **Knowledge sharing:** Mentored junior developers, reviewed code, and documented technical standards.
 
 ## How You Work Best
-- [ENVIRONMENT_PREFERENCE_1]
-- [ENVIRONMENT_PREFERENCE_2]
-- [ENVIRONMENT_PREFERENCE_3]
+- Not yet specified by the candidate. Resume evidence shows work across development, production support, and cross-functional technical collaboration.
 
 ## Growth Areas (frame positively in applications)
-- **[AREA_1]:** [HOW_TO_FRAME_IT_POSITIVELY]
-- **[AREA_2]:** [HOW_TO_FRAME_IT_POSITIVELY]
+- Not yet specified. Do not infer a weakness from missing resume information.
 
 ## Mapping to Job Posting Language
 
-When a job posting mentions these keywords, it's a **strong behavioral fit**:
-- [KEYWORD_OR_PHRASE_THAT_MATCHES_YOUR_STYLE]
-- [ANOTHER_KEYWORD]
+When a posting mentions these, they may align with demonstrated experience:
+- System design, performance engineering, observability, production reliability, technical mentoring, and cross-functional collaboration.
 
-When a job posting mentions these, flag as **potential friction** (not deal-breaker):
-- [KEYWORD_OR_PHRASE_THAT_MIGHT_CLASH]
-- [ANOTHER_KEYWORD]
+Potential friction areas have not been identified; ask the candidate rather than infer them.
 
 ## Management Style Preferences
-- [WHAT_MANAGEMENT_STYLE_WORKS_FOR_YOU]
-- [WHAT_DOESN'T_WORK]
+- Not yet specified.
 
 ## Using This in Applications
-- **Cover letters:** [HOW_TO_WEAVE_IN_BEHAVIORAL_STRENGTHS]
-- **CV:** [WHAT_TO_EMPHASIZE]
-- **Interviews:** [WHAT_STAR_EXAMPLES_TO_USE]
-- **Don't overstate:** [WHAT_NOT_TO_CLAIM]
+- **Cover letters:** Use specific evidence of system design, performance analysis, observability, mentoring, and collaboration; do not claim a preferred work style.
+- **CV:** Emphasize technical ownership and reliability work where relevant to the target role.
+- **Interviews:** Use the resume-grounded examples in `07-interview-prep.md` and confirm missing scope or outcomes before adding detail.
+- **Don't overstate:** No formal behavioral assessment or candidate-stated work preferences are available.

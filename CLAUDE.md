@@ -1,10 +1,10 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Abhishek Kumar Pandey
 
 <!-- SETUP: This file is populated by running /setup -->
 <!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Abhishek Kumar Pandey, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -16,21 +16,26 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Abhishek Kumar Pandey
+- **Location:** Bengaluru, Karnataka, India (job search limited to Bengaluru)
+- **Contact:** +91-9589276146 | abhishekpandey8492@gmail.com
+- **LinkedIn:** https://linkedin.com/in/abhishek-kumar-pandey
+- **Portfolio:** https://senior-java-kingdom-portfolio.vercel.app
+- **GitHub:** https://github.com/ZippyAbhishek
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
+  | English | Proficient |
+  | Hindi | Proficient |
   <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
   working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
   undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
   lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
   04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **CV language:** English
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Currently employed; Senior Software Developer at Wipro Technologies (resume says Apr 2022 - Current)
+- **LinkedIn headline:** Not specified in resume
 
 ### Work authorization
 <!-- One entry per country you apply in, always naming the country, entries separated by "; ".
@@ -38,62 +43,72 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
 for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
 Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** India: citizen, no sponsorship needed
 
 ### Education
 <!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Bachelor of Engineering in Computer Science and Engineering** (2009-2013) - S. I. R. T. College, R. G. P. V. University, Bhopal; 74.33%
+- **Class XII, PCM** (2008-2009) - U.P. Board, Sultanpur; 72%
+- **High School Diploma** (2005-2006) - JBIC, Sultanpur; 65.1%
 
 ### Professional Experience
 <!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Senior Software Developer** (Apr 2022 - Present) - **Wipro Technologies** (Mumbai)
+  - Designs and enhances enterprise Java applications and Spring Boot services for scalability, performance, and maintainability; contributes to service boundaries, API contracts, and integration design.
+  - Builds observability with Splunk dashboards and OpenTelemetry tracing/metrics; supports Kafka-based asynchronous processing.
+  - Performs load testing with JMeter, JVM/thread analysis with VisualVM, Oracle AWR analysis, and end-to-end performance tuning.
+  - Coordinates Jenkins/Maven releases and automates deployment and operational work with Ansible and Linux scripting; writes technical designs and mentors/reviews developers.
+- **Technical Analyst** (Mar 2021 - Mar 2022) - **Oracle Financial Services Software** (Mumbai, India)
+  - Produced technical requirements and project reporting; analyzed OBDX project information, standardized operational reporting, and troubleshot software issues.
+- **Technical Lead** (Jan 2018 - Mar 2021) - **Tata Consultancy Services** (Mumbai, India)
+  - Led technical planning, application enhancements, technical solutions, and coordination of development milestones; modernized code and supported Linux/Solaris environments.
+- **Software Developer** (Dec 2015 - Jan 2018) - **MBit Computraining Pvt. Ltd.** (TCS third-party payroll; Mumbai, India)
+  - Developed Java/JSP web applications, participated in architecture and design, and maintained reusable code and presentation layers.
+- **Software Engineer** (Aug 2014 - Sep 2015) - **ARV Technologies** (Delhi, India)
+  - Developed and supported Java/J2EE applications, implemented MVC, tested and debugged features, and gathered requirements.
+- **Software Developer (Trainee)** (Jul 2013 - Aug 2014) - **Commercemuse Pvt. Ltd.** (Bangalore, India)
+  - Worked on Java, JSP, Servlets, JavaBeans, database-backed features, and responsive web pages; participated in Scrum.
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Java, Spring, Spring Boot, Spring Batch, Microservices, system design, application architecture, performance tuning, REST APIs
+- **Secondary:** Kafka, Hibernate, Oracle Database, Spring AI, prompt engineering, retrieval-augmented generation (RAG), AI integration, HTML, CSS, JavaScript
+- **Domain:** Enterprise and financial services software, distributed systems, observability, production support, performance engineering
+- **Software:** Splunk, OpenTelemetry, Log4j, JMeter, VisualVM, Oracle AWR, Jenkins, Maven, Ansible, Linux, Radar, Miro, Mermaid, Git
 
 ### Certifications
 <!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- No certifications listed in the resume.
 
 ### Publications
 <!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- No publications listed in the resume.
 
 ### Awards
 <!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- No awards listed in the resume.
 
 ### Behavioral Profile
 <!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Assessment:** No formal behavioral assessment included in the resume.
+- **Strengths evidenced by experience:** Technical leadership, system design, performance diagnosis, observability, cross-functional collaboration, mentoring, and production stability.
+- **Growth areas:** Not specified by the candidate.
+- **Thrives in:** Not specified by the candidate.
 
 ### What Excites You
 <!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- The resume states a goal of moving toward Java Architect / Associate Architect work with more system design ownership.
+- The resume emphasizes performance, observability, scalability, and platform stability.
+- The resume lists Spring AI, RAG, and prompt engineering; whether these are motivating focus areas is not yet confirmed.
 
 ### Target Sectors
 <!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Enterprise software and financial services technology
+- Roles targeting Java Architect or Associate Architect; specific target companies not specified
 
 ### Deal-breakers
 <!-- Hard constraints on job search. Language requirements are handled separately and
 automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Deal-breakers and must-haves are not yet identified (candidate is unsure).
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
